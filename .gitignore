@@ -1,0 +1,19 @@
+# Built binaries (root-level only)
+/speedtest
+/speedtest-gui
+/speedtest-widget
+
+# Cross-compilation artifacts
+dist/
+fyne-cross/
+
+# Go build cache
+*.test
+*.out
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
